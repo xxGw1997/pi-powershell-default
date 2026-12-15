@@ -1,5 +1,9 @@
 {
   "name": "pi-powershell-default",
+  "author": {
+    "name": "xxgw",
+    "email": "540040588@qq.com"
+  },
   "version": "0.1.0",
   "description": "Pi extension that makes PowerShell 7 the default terminal tool on Windows while keeping bash available",
   "license": "MIT",
