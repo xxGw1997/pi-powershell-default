@@ -1,0 +1,28 @@
+{
+  "name": "pi-powershell-default",
+  "version": "0.1.0",
+  "description": "Pi extension that makes PowerShell 7 the default terminal tool on Windows while keeping bash available",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "powershell",
+    "pwsh",
+    "windows",
+    "shell"
+  ],
+  "type": "module",
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}
